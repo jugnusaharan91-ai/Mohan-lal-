@@ -1,0 +1,9 @@
+{
+  "name": "Free AI setup (OmniRoute + Claude Code)",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:24",
+  "postCreateCommand": "npm install -g omniroute @anthropic-ai/claude-code",
+  "forwardPorts": [20128],
+  "portsAttributes": {
+    "20128": { "label": "OmniRoute Dashboard" }
+  }
+}
